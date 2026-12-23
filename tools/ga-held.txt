@@ -11,3 +11,5 @@ eco~Who is a 'Lakhpati Didi'?~A self-help group woman earning at least \u20B91 l
 cult~Koli dance belongs to the fishing community of which State?~Maharashtra~Bihar~Odisha~Rajasthan~Lavani is also from Maharashtra.
 comp~A computer working for hours without tiring shows which trait?~Diligence~Versatility~Speed~Storage~Versatility is doing many kinds of jobs.
 cur~Which Indian won the Women's Candidates chess tournament in 2026?~R. Vaishali~Koneru Humpy~Divya Deshmukh~D. Harika~Javokhir Sindarov of Uzbekistan won the open event.
+polity~To whom does the President of India address a resignation letter?~Vice President~Chief Justice of India~Prime Minister~Speaker of the Lok Sabha~The Vice President acts as President until a new one is elected.
+polity~Who chairs the GST Council?~Union Finance Minister~Prime Minister~RBI Governor~President~It is set up under Article 279A.

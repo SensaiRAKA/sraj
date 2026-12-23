@@ -131,4 +131,42 @@ comp~Compared with DRAM, SRAM is:~faster and costlier~slower and cheaper~non-vol
 comp~What does LAN stand for?~Local Area Network~Large Area Network~Linked Access Node~Long Access Network~WAN is Wide Area Network.
 comp~Which spreadsheet feature is missing from a basic word processor?~Automatic calculation with cell formulas~Changing fonts~Bold text~Printing~Formulas in Excel start with =.
 env~Environment (Protection) Act was passed in which year?~1986~1972~1980~1974~It was enacted in May 1986 and came into force that November.
+polity~Who chaired the Drafting Committee of the Constitution?~B. R. Ambedkar~Rajendra Prasad~Jawaharlal Nehru~B. N. Rau~Rajendra Prasad was President of the Constituent Assembly. B. N. Rau was its constitutional adviser.
+polity~When was the Constitution of India adopted by the Constituent Assembly?~26 November 1949~26 January 1950~15 August 1947~9 December 1946~It came into force on 26 January 1950. 26 November is kept as Constitution Day.
+polity~Who was the permanent President of the Constituent Assembly?~Rajendra Prasad~B. R. Ambedkar~Sachchidananda Sinha~Vallabhbhai Patel~Sachchidananda Sinha was only the temporary chairman at the start.
+polity~When did the Constituent Assembly first meet?~9 December 1946~26 November 1949~15 August 1947~26 January 1950~It met in New Delhi.
+polity~Who moved the Objectives Resolution in the Constituent Assembly?~Jawaharlal Nehru~B. R. Ambedkar~Rajendra Prasad~K. M. Munshi~It was moved on 13 December 1946 and shaped the Preamble.
+polity~India's Directive Principles were borrowed from which country's constitution?~Ireland~USA~Canada~Australia~Judicial review follows the USA.
+polity~The idea of the Concurrent List was borrowed from which country?~Australia~Canada~Ireland~South Africa~A federation with a strong centre came from Canada.
+polity~The parliamentary form of government was borrowed from which country?~United Kingdom~USA~France~Germany~Liberty, equality and fraternity follow the French model.
+polity~What is the minimum age to be elected President of India?~35 years~30 years~25 years~40 years~The President must also be qualified to be elected to the Lok Sabha.
+polity~Who gives the oath of office to the President of India?~Chief Justice of India~Vice President~Speaker of the Lok Sabha~Prime Minister~In the Chief Justice's absence, the seniormost Supreme Court judge does it.
+polity~Who is the ex-officio Chairman of the Rajya Sabha?~Vice President~President~Speaker~Prime Minister~The Vice President is elected by members of both Houses of Parliament.
+polity~Which officer has the right to speak in Parliament but not to vote?~Attorney General~Chief Election Commissioner~Comptroller and Auditor General~Chief Justice of India~The Attorney General is the government's chief legal adviser, under Article 76.
+polity~The Comptroller and Auditor General is appointed under which Article?~Article 148~Article 76~Article 280~Article 324~The CAG audits the accounts of the Union and the States.
+polity~The Finance Commission is set up under which Article?~Article 280~Article 148~Article 324~Article 315~It recommends how taxes are shared between the Centre and the States.
+polity~The Finance Commission is normally set up every how many years?~5~3~6~10~The President appoints it.
+polity~UPSC and State Public Service Commissions come under which Article?~Article 315~Article 280~Article 148~Article 343~The UPSC recruits for the central civil services.
+polity~What is the retirement age of a Supreme Court judge?~65 years~62 years~60 years~70 years~The Court sits in New Delhi.
+polity~When did the Supreme Court of India come into being?~1950~1935~1947~1956~It was inaugurated on 28 January 1950 and replaced the Federal Court.
+polity~The Lok Sabha can have at most how many members under the present Constitution?~550~545~552~500~It was 552 until the two nominated Anglo-Indian seats were ended in 2020.
+polity~What is the normal term of the Lok Sabha?~5 years~6 years~4 years~3 years~It can be dissolved earlier.
+polity~Who presides over a joint sitting of Parliament?~Speaker of the Lok Sabha~Vice President~President~Prime Minister~The President calls the joint sitting under Article 108.
+polity~Which writ orders that a detained person be brought before the court?~Habeas corpus~Mandamus~Certiorari~Quo warranto~'Corpus' is Latin for body. The writ guards against unlawful detention.
+polity~Which writ commands a public authority to do its duty?~Mandamus~Habeas corpus~Prohibition~Quo warranto~It means 'we command'.
+polity~Which writ asks by what authority a person holds a public office?~Quo warranto~Certiorari~Mandamus~Prohibition~It is Latin for 'by what warrant'.
+polity~The Anti-Defection Law was added by which amendment?~52nd~42nd~61st~73rd~It was passed in 1985 and added the Tenth Schedule.
+polity~Which amendment lowered the voting age from 21 to 18?~61st~44th~52nd~86th~It was passed in 1988 and came into force in 1989.
+polity~The 106th Amendment (2023) reserves one-third of seats for women in which bodies?~Lok Sabha and State assemblies~Rajya Sabha only~Panchayats only~High Courts~It waits on the next census and redrawing of seats before it takes effect. It is also called the Nari Shakti Vandan Adhiniyam.
+polity~The 'basic structure' doctrine came from which case?~Kesavananda Bharati case~Golaknath case~Minerva Mills case~Maneka Gandhi case~The Supreme Court decided it in 1973.
+polity~When was the National Human Rights Commission set up?~1993~1986~2005~1950~It is a statutory body under the Protection of Human Rights Act.
+polity~When is National Voters' Day celebrated?~25 January~26 January~26 November~24 April~The Election Commission was set up on 25 January 1950.
+polity~Which committee first recommended the three-tier Panchayati Raj system?~Balwant Rai Mehta Committee~Ashok Mehta Committee~Sarkaria Commission~L. M. Singhvi Committee~The committee reported in 1957. Rajasthan started the system in 1959.
+polity~Which State first started Panchayati Raj in 1959?~Rajasthan~Andhra Pradesh~Gujarat~Kerala~It began at Nagaur on 2 October 1959.
+polity~The State Emblem of India is taken from which monument?~Lion Capital of Ashoka, Sarnath~Sanchi Stupa~Konark Sun Temple~Allahabad pillar~The motto Satyameva Jayate comes from the Mundaka Upanishad.
+polity~How many spokes are in the Ashoka Chakra on the national flag?~24~22~28~32~Pingali Venkayya is linked with the design of the flag.
+polity~What is the ratio of width to length of the Indian national flag?~2:3~3:5~1:2~3:4~The flag was adopted on 22 July 1947.
+polity~When was Jana Gana Mana adopted as the national anthem?~24 January 1950~26 January 1950~15 August 1947~22 July 1947~A full version takes about 52 seconds.
+polity~Who appoints the Governor of a State?~President~Prime Minister~Chief Minister~Chief Justice of the High Court~The Governor holds office during the President's pleasure.
+polity~In which year was the Right to Information Act passed?~2005~2002~2009~2013~It came fully into force on 12 October 2005.
 `;
