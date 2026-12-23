@@ -84,4 +84,42 @@ comp~Which shortcut undoes the last action?~Ctrl + Z~Ctrl + Y~Ctrl + X~Ctrl + U~
 comp~Which memory loses its data when power goes off?~RAM~ROM~Hard disk~Pen drive~RAM is only a temporary workspace.
 comp~An operating system is which kind of software?~System software~Application software~Utility hardware~Firmware only~Drivers are system software too. Excel is application software.
 comp~How many bytes are in one kilobyte (binary)?~1024~1000~512~2048~1 byte is 8 bits.
+hist~Who led the Mahad Satyagraha of 1927?~B. R. Ambedkar~Jyotirao Phule~Mahatma Gandhi~E. V. Ramasamy~It claimed the right of Dalits to draw water from the public tank at Mahad.
+hist~Where was the first session of the Indian National Congress held in 1885?~Bombay~Calcutta~Madras~Poona~W. C. Bonnerjee presided over 72 delegates.
+hist~The First Battle of Panipat (1526) was fought between Babur and whom?~Ibrahim Lodi~Rana Sanga~Hemu~Sikandar Lodi~It marked the start of Mughal rule in India.
+hist~Who is known for the slogan 'Swaraj is my birthright and I shall have it'?~Bal Gangadhar Tilak~Bipin Chandra Pal~Lala Lajpat Rai~Subhas Chandra Bose~Tilak published the newspapers Kesari and Mahratta.
+hist~Who wrote the Tamil epic Silappatikaram?~Ilango Adigal~Thiruvalluvar~Kamban~Sattanar~He is traditionally described as a prince who became a Jain monk.
+hist~Who was the first Finance Minister of independent India?~R. K. Shanmukham Chetty~John Mathai~C. D. Deshmukh~Morarji Desai~He held the post from 1947 to 1948.
+polity~How many members does the President nominate to the Rajya Sabha?~12~2~10~14~They come from literature, science, art and social service.
+polity~The 69th Amendment is about what?~National Capital Territory of Delhi~Panchayats~Anti-defection~GST~It added Articles 239AA and 239AB.
+polity~Which language is NOT in the Eighth Schedule?~English~Sanskrit~Urdu~Nepali~The Schedule has 22 languages.
+polity~A Money Bill can be introduced only in which House?~Lok Sabha~Rajya Sabha~Either House~Joint sitting~The Speaker certifies it. The Rajya Sabha can delay it for only 14 days.
+polity~The Central Information Commission is what type of body?~Statutory~Constitutional~Judicial~Private~It was created by the RTI Act, 2005.
+polity~Who appoints the Chief Election Commissioner?~President~Prime Minister~Chief Justice of India~Parliament~The Election Commission works under Article 324.
+polity~What is the minimum age to become a member of the Rajya Sabha?~30 years~25 years~35 years~21 years~Article 84 sets it.
+geo~Which soil is best known for growing cotton?~Black soil~Laterite soil~Alluvial soil~Arid soil~It is often called black cotton soil and forms on the basalt of the Deccan.
+geo~In Census 2011, which State had the highest literacy rate?~Kerala~Mizoram~Goa~Tripura~Kerala was about 94%. Bihar was the lowest at about 61.8%.
+geo~In Census 2011, what was India's sex ratio?~943~933~927~963~943 females for every 1,000 males.
+sci~Which blood group is the universal donor?~O negative~AB positive~A positive~B negative~It can be given to most people in an emergency.
+sci~Baking soda is which compound?~Sodium bicarbonate~Sodium carbonate~Sodium hydroxide~Calcium carbonate~It is used as a raising agent in baking.
+cult~N. Rajam plays which instrument?~Violin~Sitar~Flute~Sarod~N. Rajam was awarded the Padma Vibhushan in 2026.
+cult~Pandit Ravi Shankar was famous for which instrument?~Sitar~Tabla~Santoor~Shehnai~He was one of the best known sitar players in the world.
+cult~The Thousand Pillar Temple at Hanamkonda (Warangal) was built by which dynasty?~Kakatiya~Hoysala~Chola~Pallava~It was built on the order of the Kakatiya king Rudra Deva.
+cult~Who built Fatehpur Sikri?~Akbar~Shah Jahan~Babur~Aurangzeb~Its Buland Darwaza marks his Gujarat victory.
+cult~Who wrote 'Anandamath', which contains Vande Mataram?~Bankim Chandra Chatterjee~Rabindranath Tagore~Sarat Chandra Chatterjee~Premchand~It was published in 1882. His name is also spelt Chattopadhyay.
+cult~Who wrote 'Discovery of India'?~Jawaharlal Nehru~Mahatma Gandhi~B. R. Ambedkar~S. Radhakrishnan~He wrote it in Ahmednagar Fort jail.
+cult~Which languages became classical in 2008?~Telugu and Kannada~Tamil and Sanskrit~Malayalam and Odia~Marathi and Pali~Tamil 2004, Sanskrit 2005, Malayalam 2013, Odia 2014.
+cult~The first passenger train in India (1853) ran between Bombay and where?~Thane~Poona~Surat~Kalyan~It ran for about 34 km.
+cult~Where is the headquarters of Indian Railways' Southern zone?~Chennai~Secunderabad~Hubballi~Bengaluru~Railway zones and their headquarters are worth learning as a list.
+cult~National Sports Day (29 August) marks whose birthday?~Dhyan Chand~Milkha Singh~P. T. Usha~Kapil Dev~He was a hockey player.
+cult~When is World Mental Health Day?~10 October~24 October~7 April~5 June~It was first observed in 1992.
+comp~What does HTTP stand for?~HyperText Transfer Protocol~High Transfer Text Program~HyperText Transmission Program~Host Text Transfer Protocol~It is the protocol web pages use.
+comp~Which part of the CPU does calculations and comparisons?~ALU~Control unit~Register~Cache~ALU means Arithmetic Logic Unit.
+env~Which gases are the main greenhouse gases raised by human activity?~Carbon dioxide, methane, nitrous oxide~Oxygen, nitrogen, argon~Helium, neon, argon~Hydrogen, oxygen, ozone~They trap heat leaving the Earth.
+env~Which layer of the atmosphere has most of the ozone?~Stratosphere~Troposphere~Mesosphere~Thermosphere~Ozone absorbs harmful ultraviolet rays.
+env~Which irrigation method sends water drop by drop to roots?~Drip~Flood~Sprinkler~Furrow~Little water is lost, so it is very efficient.
+env~Project Tiger began in which year?~1973~1992~1985~2006~It was launched on 1 April 1973.
+env~Kaziranga National Park is best known for which animal?~One-horned rhinoceros~Asiatic lion~Snow leopard~Blackbuck~It is in Assam. It has the world's largest population of the Indian rhinoceros.
+env~The Ramsar Convention protects what?~Wetlands~Deserts~Forests~Glaciers~It was signed in Ramsar, Iran, in 1971.
+env~The pollutant PM2.5 means particles that are:~2.5 micrometres or smaller~2.5 millimetres wide~2.5 grams each~25 micrometres wide~They reach deep into the lungs.
 `;

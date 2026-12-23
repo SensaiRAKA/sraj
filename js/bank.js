@@ -44,7 +44,7 @@ var PACKS = {
     name: "RRB NTPC Graduate CBT 1", date: "2026-12-29", neg: 1 / 3,
     sections: { ga: "General awareness", ma: "Mathematics", re: "Reasoning" },
     diagnostic: { mins: 27, pick: [
-      ["hist", 2], ["polity", 2], ["geo", 1], ["sci", 2], ["eco", 1], ["cult", 1], ["comp", 1],
+      ["hist", 1], ["cur", 1], ["polity", 2], ["geo", 1], ["sci", 2], ["eco", 1], ["cult", 1], ["comp", 1],
       ["pct", 1], ["profit", 1], ["interest", 1], ["ratio", 1], ["avg", 1], ["work", 1], ["speed", 1], ["number", 1], ["algebra", 1], ["mensur", 1],
       ["floors", 1], ["circle", 1], ["coding", 1], ["lanalogy", 1], ["nseries", 1], ["syllogism", 1], ["datasuff", 1], ["blood", 1], ["direction", 1], ["symbols", 1]] },
     /* the real paper: 40 general awareness, 30 maths, 30 reasoning in 90 minutes */
