@@ -302,4 +302,14 @@ env~The Kyoto Protocol (1997) deals with what?~Greenhouse gas emissions~Ozone la
 env~Which was India's first national park?~Jim Corbett~Kaziranga~Gir~Kanha~It was set up in 1936 as Hailey National Park.
 env~Gir National Park is the home of which animal?~Asiatic lion~One-horned rhinoceros~Snow leopard~Wild ass~It is in Gujarat.
 env~Which is the largest mangrove forest in the world?~Sundarbans~Bhitarkanika~Pichavaram~Everglades~It is spread over India and Bangladesh.
+cult~Who built the Taj Mahal?~Shah Jahan~Akbar~Jahangir~Humayun~It was built in memory of Mumtaz Mahal, at Agra.
+cult~Where is the headquarters of Northern Railway?~New Delhi~Gorakhpur~Jaipur~Prayagraj~Its office is at Baroda House.
+cult~In which year did UNESCO list the Darjeeling Himalayan Railway as a World Heritage Site?~1999~2005~2008~1987~Two more lines were added later, and the group is called the Mountain Railways of India.
+cult~What is the train protection system developed in India called?~Kavach~Garuda~Suraksha~Rakshak~It can apply the brakes by itself, which lowers the risk of a collision. The word means armour.
+comp~What does CPU stand for?~Central Processing Unit~Central Program Unit~Computer Processing Unit~Control Processing Unit~It carries out the instructions of a program.
+comp~Who is called the father of the computer?~Charles Babbage~Alan Turing~Bill Gates~John von Neumann~He designed the Analytical Engine.
+comp~What does URL stand for?~Uniform Resource Locator~Universal Resource Link~Uniform Register Link~Unified Resource Location~It is a web address.
+comp~What does PDF stand for?~Portable Document Format~Printed Document File~Public Data Format~Portable Data File~It was developed by Adobe.
+comp~Which number system do computers use?~Binary~Decimal~Octal~Roman~Binary uses only 0 and 1.
+comp~Which of these is an input device?~Keyboard~Monitor~Printer~Speaker~A mouse, scanner and microphone are input devices too.
 `;
