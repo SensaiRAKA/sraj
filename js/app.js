@@ -41,11 +41,13 @@ function home() {
   let task, btn;
   if (live) { task = `${live.title} is still open.`; btn = `<button class="go full" data-do="resume">Carry on</button>`; }
   else if (!diag) { task = "Start with the diagnostic: 30 questions in 27 minutes. It shows where the marks are leaking, and your drills follow from it."; btn = `<button class="go full" data-do="diag">Start the diagnostic</button>`; }
+  else if (day() >= "2026-12-27" && n > 0 && !did("mock1")) { task = "Today is for the first full mock: 100 questions in 90 minutes."; btn = `<button class="go full" data-do="mock1">Start mock 1</button>`; }
+  else if (day() >= "2026-12-28" && n > 0 && !did("mock2")) { task = "Take the second mock in the morning, then keep the rest of the day light."; btn = `<button class="go full" data-do="mock2">Start mock 2</button>`; }
   else if (ar.length) { task = `Work on ${T[ar[0].k].n.toLowerCase()} next. ${why(ar[0])}.`; btn = `<button class="go full" data-topic="${ar[0].k}">Open ${esc(T[ar[0].k].n.toLowerCase())}</button>`; }
   else { task = "No weak area is showing yet. Do a mixed drill to test more topics."; btn = `<button class="go full" data-do="mix">Start a mixed drill</button>`; }
   chrome("home");
   const today = attempts(st).filter(a => day(a.t) === day()), done = today.reduce((x, a) => x + a.per.length, 0), sk = streak(st);
-  const drillsOn = d => attempts(st).filter(a => day(a.t) === d && a.kind !== "diag").length;
+  const drillsOn = d => attempts(st).filter(a => day(a.t) === d && a.kind === "drill").length;
   const plan = [["2026-12-24", "Take the diagnostic", diag], ["2026-12-25", "Four drills on your top opportunity areas. Download the admit card", drillsOn("2026-12-25") >= 4], ["2026-12-26", "Four more drills, then retry your mistakes", drillsOn("2026-12-26") >= 4], ["2026-12-27", "Full 90-minute mock, then review every mistake", attempts(st).some(a => a.kind === "mock1")], ["2026-12-28", "Second mock in the morning, light revision, early night", attempts(st).some(a => a.kind === "mock2")], ["2026-12-29", "Exam day. Carry the admit card and original Aadhaar", false]];
   app.innerHTML = `<div class="board"><div><div class="frame"><div class="flex"><span class="n">${n > 0 ? n : n === 0 ? "0" : "\u2013"}</span><h1>${n > 1 ? "days to your exam" : n === 1 ? "day to your exam" : n === 0 ? "Exam today" : "Exam date passed"}</h1></div><p>RRB NTPC CBT 1, 29 December 2026</p></div><p style="margin-top:14px">${esc(task)}</p>${btn}</div></div>
   <div class="wrap"><div class="stats"><div><b>${done}</b><span>questions today</span></div><div><b>${sk}</b><span>day streak</span></div><div><b>${ms}</b><span>mistakes to fix</span></div></div>
@@ -70,6 +72,7 @@ function areasView() { chrome("areas"); app.innerHTML = `<div class="wrap"><h1>O
 function drills() {
   chrome("drills"); const st = Store.state, s = stats(st), ms = openMiss(st).length;
   app.innerHTML = `<div class="wrap"><h1>Drills</h1><p class="dim">Ten questions. You see the worked solution after each answer.</p><div class="row" style="margin-top:14px"><button class="yel" data-do="mix">Mixed drill</button>${ms ? `<button class="alt" data-do="miss">Retry ${ms} mistake${ms > 1 ? "s" : ""}</button>` : ""}<button class="alt" data-do="diag">${hasDiag(st) ? "New diagnostic" : "Diagnostic"}</button></div>
+  <h2>Full mocks</h2><p class="dim">100 questions in 90 minutes, set out like the real paper. Best kept for 27 and 28 December.</p><div class="row" style="margin-top:12px">${["mock1", "mock2"].map((k, i) => `<button class="${did(k) ? "alt" : "yel"}" data-do="${k}">Mock ${i + 1}${did(k) ? " (done, take again)" : ""}</button>`).join("")}</div>
   ${Object.keys(P.sections).map(k => `<h2>${P.sections[k]}</h2><ul class="list">${Object.values(s).filter(x => x.k && T[x.k].s === k).map(topicRow).join("")}</ul>`).join("")}</div>`;
 }
 function topic(k) {
@@ -138,7 +141,10 @@ function past(id) { const st = follow || Store.state, a = st.attempts[id]; if (!
 
 /* ---------- starting things ---------- */
 const seenIds = () => stats(Store.state)._seen;
-function diag() { const again = hasDiag(Store.state), s0 = again ? seed() : 2912, sn = seenIds(), used = {}, qs = []; P.diagnostic.pick.forEach((p, i) => Bank.take(p[0], p[1], s0 + i * 37, sn).forEach(q => { if (!used[q.id]) { used[q.id] = 1; qs.push(q); } })); begin({ kind: "diag", mode: "test", title: "Diagnostic", mins: P.diagnostic.mins, qs }); }
+function diag() { const again = hasDiag(Store.state), s0 = again ? seed() : 2912, sn = seenIds(), used = {}, qs = []; P.diagnostic.pick.forEach((p, i) => T[p[0]] && Bank.take(p[0], p[1], s0 + i * 37, sn).forEach(q => { if (!used[q.id]) { used[q.id] = 1; qs.push(q); } })); begin({ kind: "diag", mode: "test", title: "Diagnostic", mins: P.diagnostic.mins, qs }); }
+const did = k => attempts(Store.state).some(a => a.kind === k);
+function mock(k) { begin({ kind: k, mode: "test", title: k === "mock1" ? "Mock 1" : "Mock 2", mins: P.mock.mins, qs: Bank.mock(P.mock, k, seenIds()) }); }
+function askMock(k) { ask("Start " + (k === "mock1" ? "mock 1" : "mock 2") + "?", "100 questions in 90 minutes, with a third of a mark off for each wrong answer. The clock keeps running once you start, so keep the full 90 minutes free.", "Start", k + "go"); }
 function drill(k, n, timed) { begin({ kind: "drill", mode: "drill", title: T[k].n, qs: Bank.take(k, n, seed(), seenIds()), mins: timed ? T[k].sec * n / 60 : 0 }); }
 function mixed(ks, title) { const sn = seenIds(), qs = []; for (let i = 0; qs.length < 10 && i < 60; i++) { const q = Bank.take(ks[i % ks.length], 3, seed(), sn).find(q => !qs.some(z => z.id === q.id)); if (q) qs.push(q); } begin({ kind: "drill", mode: "drill", title, qs }); }
 function missed(k) { const m = openMiss(Store.state).filter(e => !k || e[1].q.t === k).sort((a, b) => a[1].at - b[1].at).slice(0, 10).map(e => e[1].q); if (m.length) begin({ kind: "drill", mode: "drill", title: "Mistakes retry", qs: m }); }
@@ -149,6 +155,7 @@ function route() {
   if (!h.startsWith("topic-")) app.scrollTop = 0;
 }
 const acts = {
+  mock1() { askMock("mock1"); }, mock2() { askMock("mock2"); }, mock1go() { dlg.close(); mock("mock1"); }, mock2go() { dlg.close(); mock("mock2"); },
   diag, resume() { const v = Store.live(); if (!v) return home(); run = v; if (run.end && run.end < Date.now()) return finish(); play(); }, weak() { mixed(areas(stats(Store.state)).slice(0, 5).map(x => x.k), "Weak areas mix"); }, mix() { mixed(Bank.shuffle(Object.keys(T), Math.random).slice(0, 10), "Mixed drill"); }, miss() { missed(); },
   palette, close() { dlg.close(); if (run) run.at = Date.now(); }, leave() { dlg.close(); spend(); keep(); go("home"); },
   mark() { run.mark[run.i] = !run.mark[run.i]; keep(); draw(); }, clear() { delete run.ans[run.i]; keep(); draw(); }, skip() { spend(); run.shown = true; (run.done = run.done || {})[run.i] = 1; keep(); draw(); },
