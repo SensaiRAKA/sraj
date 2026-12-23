@@ -122,4 +122,13 @@ env~Project Tiger began in which year?~1973~1992~1985~2006~It was launched on 1 
 env~Kaziranga National Park is best known for which animal?~One-horned rhinoceros~Asiatic lion~Snow leopard~Blackbuck~It is in Assam. It has the world's largest population of the Indian rhinoceros.
 env~The Ramsar Convention protects what?~Wetlands~Deserts~Forests~Glaciers~It was signed in Ramsar, Iran, in 1971.
 env~The pollutant PM2.5 means particles that are:~2.5 micrometres or smaller~2.5 millimetres wide~2.5 grams each~25 micrometres wide~They reach deep into the lungs.
+hist~Flake tools and the Levallois technique belong mainly to which period?~Middle Palaeolithic~Mesolithic~Neolithic~Chalcolithic~Flakes were struck from a prepared core and used as scrapers and knives.
+geo~Which is the largest ocean?~Pacific~Atlantic~Indian~Arctic~Its deepest point is the Mariana Trench.
+sci~Sound cannot travel through:~Vacuum~Water~Steel~Air~Sound needs a medium. It travels far faster in steel than in air.
+sci~What type of receptor detects taste?~Gustatory~Olfactory~Auditory~Thermal~Taste buds hold the taste receptor cells.
+comp~Which file type is a program you can run in Windows?~.exe~.jpg~.mp3~.txt~Files ending in .exe are executable programs.
+comp~Compared with DRAM, SRAM is:~faster and costlier~slower and cheaper~non-volatile~refreshed constantly~So SRAM is used for CPU cache and DRAM for main memory.
+comp~What does LAN stand for?~Local Area Network~Large Area Network~Linked Access Node~Long Access Network~WAN is Wide Area Network.
+comp~Which spreadsheet feature is missing from a basic word processor?~Automatic calculation with cell formulas~Changing fonts~Bold text~Printing~Formulas in Excel start with =.
+env~Environment (Protection) Act was passed in which year?~1986~1972~1980~1974~It was enacted in May 1986 and came into force that November.
 `;

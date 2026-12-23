@@ -30,4 +30,13 @@ cur~India's rank in the Global Peace Index 2026 is:~127~115~137~99~Iceland is fi
 cur~India's rank in the Global Gender Gap Index 2026 is:~131~127~138~116~It covers 145 countries. The World Economic Forum publishes it and Iceland is first.
 cur~India's rank in the Global Hunger Index 2026 is:~100~111~102~89~India's score of 24.1 is in the 'serious' band.
 cur~India's rank in the Environmental Performance Index 2026 is:~176 of 177~120 of 177~98 of 177~150 of 177~India scored 22.46. Estonia is first.
+cur~Exercise Mountain Guardian 2026 was held between India and which country?~UAE~Nepal~France~Japan~The first edition was held at Chaubatia, Uttarakhand.
+cur~The UN day for safe, secure and trustworthy AI falls on which date?~31 August~16 September~10 October~11 May~Tajikistan proposed the resolution. It is to be observed from 2027.
+cur~Which team won IPL 2026?~Royal Challengers Bengaluru~Gujarat Titans~Punjab Kings~Mumbai Indians~They beat Gujarat Titans in the final and had also won in 2025.
+cur~Which team won the Women's T20 World Cup 2026?~Australia~England~India~South Africa~They beat England at Lord's by 7 wickets.
+cur~Who became Chief of Defence Staff in 2026?~N. S. Raja Subramani~Anil Chauhan~Upendra Dwivedi~Dhiraj Seth~He succeeded General Anil Chauhan.
+cur~Who took charge as Chief of the Army Staff on 30 June 2026?~Dhiraj Seth~Upendra Dwivedi~N. S. Raja Subramani~Manoj Pande~He succeeded General Upendra Dwivedi.
+cur~Who is the Chief Justice of India in December 2026?~Surya Kant~B. R. Gavai~B. V. Nagarathna~Sanjiv Khanna~He took office on 24 November 2025.
+cur~Phase I of Census 2027, which began in April 2026, covers what?~Houselisting and housing~Counting of people~Economic survey~Livestock count~It is the first Indian census to let people fill in their own details.
+cur~The B.E.T.I. campaign launched in December 2026 belongs to which ministry?~Skill Development and Entrepreneurship~Women and Child Development~Education~Rural Development~B.E.T.I. stands for Building Employability Through Inclusion.
 `;

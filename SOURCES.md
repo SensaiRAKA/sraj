@@ -19,3 +19,7 @@ Matched to the English Wikipedia page on the subject of each question, apart fro
 - Repo rate: [TaxGuru copy of the RBI statement](https://taxguru.in/rbi/rbi-raises-repo-rate-6-percent-december-2026-mpc-meeting.html)
 - Index ranks: [BookOfExams](https://www.bookofexams.in/notes/indices-and-reports-2026-india-rank/) and [Current Affairs Pulse](https://currentaffairspulse.com/important-current-affairs/indias-rank-in-global-indices-2026)
 - Vice President: TrickySSC, above
+- Chief of Defence Staff, Army chief, Chief Justice, Census 2027, IPL, Women's T20 World Cup: the English Wikipedia page on each
+- Exercise Mountain Guardian: [Insights on India](https://www.insightsonindia.com/2026/10/06/exercise-mountain-guardian-2026/)
+- UN day on trustworthy AI: [Qazinform](https://qazinform.com/news/un-approves-tajikistans-landmark-initiative-to-secure-ai-future-794faa)
+- B.E.T.I. campaign: [Bank Exams Today](https://currentaffairs.bankexamstoday.com/2026/12/current-affairs-one-liner-19th-december.html)
