@@ -13,3 +13,7 @@ comp~A computer working for hours without tiring shows which trait?~Diligence~Ve
 cur~Which Indian won the Women's Candidates chess tournament in 2026?~R. Vaishali~Koneru Humpy~Divya Deshmukh~D. Harika~Javokhir Sindarov of Uzbekistan won the open event.
 polity~To whom does the President of India address a resignation letter?~Vice President~Chief Justice of India~Prime Minister~Speaker of the Lok Sabha~The Vice President acts as President until a new one is elected.
 polity~Who chairs the GST Council?~Union Finance Minister~Prime Minister~RBI Governor~President~It is set up under Article 279A.
+hist~In whose reign did the Chinese pilgrim Hiuen Tsang (Xuanzang) visit India?~Harsha~Chandragupta II~Ashoka~Samudragupta~Xuanzang studied at Nalanda.
+hist~Who founded the Slave (Mamluk) dynasty of Delhi?~Qutb-ud-din Aibak~Iltutmish~Balban~Razia Sultan~He began the Qutb Minar, and Iltutmish completed it.
+eco~Who is called the father of the Green Revolution in India?~M. S. Swaminathan~Verghese Kurien~Norman Borlaug~P. C. Mahalanobis~Norman Borlaug began it worldwide.
+eco~The Consumer Price Index in India is published by whom?~National Statistical Office~RBI~SEBI~NITI Aayog~The RBI uses CPI for its inflation target.

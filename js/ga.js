@@ -169,4 +169,69 @@ polity~What is the ratio of width to length of the Indian national flag?~2:3~3:5
 polity~When was Jana Gana Mana adopted as the national anthem?~24 January 1950~26 January 1950~15 August 1947~22 July 1947~A full version takes about 52 seconds.
 polity~Who appoints the Governor of a State?~President~Prime Minister~Chief Minister~Chief Justice of the High Court~The Governor holds office during the President's pleasure.
 polity~In which year was the Right to Information Act passed?~2005~2002~2009~2013~It came fully into force on 12 October 2005.
+hist~The Great Bath was found at which Indus Valley site?~Mohenjo-daro~Harappa~Lothal~Dholavira~Mohenjo-daro is in Sindh, Pakistan.
+hist~Which is the oldest of the four Vedas?~Rigveda~Samaveda~Yajurveda~Atharvaveda~It is a collection of hymns, arranged in ten books called mandalas.
+hist~Where did the Buddha give his first sermon?~Sarnath~Bodh Gaya~Kushinagar~Lumbini~He taught in the deer park there, after his enlightenment at Bodh Gaya.
+hist~Who was the 24th Tirthankara of Jainism?~Mahavira~Parshvanatha~Rishabhanatha~Neminatha~He is the last of the 24 Tirthankaras.
+hist~Who founded the Maurya Empire?~Chandragupta Maurya~Ashoka~Bindusara~Brihadratha~He was guided by Chanakya. Bindusara was his son and Ashoka his grandson.
+hist~Who wrote the 'Indica'?~Megasthenes~Fa-Hien~Hiuen Tsang~Al-Biruni~Megasthenes was a Greek envoy at the court of Chandragupta Maurya.
+hist~After which war did Ashoka give up conquest and turn to ahimsa (non-violence)?~Kalinga War~Battle of Hydaspes~Battle of Kannauj~Battle of Tarain~Kalinga covers much of today's Odisha.
+hist~Which Chinese pilgrim visited India in the time of Chandragupta II?~Fa-Hien (Faxian)~Hiuen Tsang~I-Tsing~Ibn Battuta~He was a Buddhist monk.
+hist~The Shaka era begins in which year?~78 CE~57 BCE~320 CE~606 CE~India's national calendar uses it.
+hist~Which Chola king sent a naval expedition to Southeast Asia?~Rajendra Chola I~Rajaraja Chola I~Karikala~Parantaka I~He was the son of Rajaraja I and built Gangaikonda Cholapuram.
+hist~Who won the Second Battle of Tarain in 1192?~Muhammad of Ghor~Prithviraj Chauhan~Mahmud of Ghazni~Qutb-ud-din Aibak~Prithviraj had won the first battle in 1191.
+hist~Which Sultan introduced market price control in Delhi?~Alauddin Khalji~Muhammad bin Tughlaq~Balban~Firoz Shah Tughlaq~The controls helped him keep a very large army.
+hist~Which Sultan moved his capital from Delhi to Daulatabad?~Muhammad bin Tughlaq~Alauddin Khalji~Iltutmish~Ibrahim Lodi~He also tried token currency in brass and copper.
+hist~Who founded the Vijayanagara Empire in 1336?~Harihara and Bukka~Krishnadevaraya~Rama Raya~Hasan Gangu~Its ruins are at Hampi in Karnataka.
+hist~The Second Battle of Panipat (1556) was won by whose forces?~Akbar~Hemu~Babur~Ahmad Shah Abdali~Hemu was defeated. Bairam Khan was Akbar's guardian.
+hist~The Third Battle of Panipat (1761) was fought between the Marathas and whom?~Ahmad Shah Abdali~Nadir Shah~The British~Hyder Ali~The Marathas lost.
+hist~In which year was the Battle of Haldighati fought?~1576~1526~1556~1605~Maharana Pratap of Mewar faced Akbar's army led by Man Singh I.
+hist~Who wrote the 'Akbarnama'?~Abul Fazl~Birbal~Faizi~Badauni~The Ain-i-Akbari is its third part.
+hist~Where was Shivaji crowned in 1674?~Raigad~Pune~Shivneri~Satara~He was born at Shivneri fort.
+hist~In which year was the Battle of Plassey fought?~1757~1764~1761~1857~Robert Clive's force defeated Siraj-ud-Daulah, Nawab of Bengal.
+hist~The Battle of Buxar was fought in which year?~1764~1757~1761~1773~The Company defeated Mir Qasim, Shuja-ud-Daula and Shah Alam II.
+hist~Who introduced the Subsidiary Alliance system?~Lord Wellesley~Lord Dalhousie~Lord Cornwallis~Lord Curzon~The Nizam of Hyderabad was the first to accept it in 1798.
+hist~The Doctrine of Lapse is linked with which Governor-General?~Lord Dalhousie~Lord Wellesley~Lord Canning~Warren Hastings~Satara was annexed under it in 1848.
+hist~Who introduced the Permanent Settlement of Bengal in 1793?~Lord Cornwallis~Lord Wellesley~Warren Hastings~Thomas Munro~It fixed the land revenue to be paid by the zamindars.
+hist~Sati was banned in 1829 under which Governor-General?~Lord William Bentinck~Lord Dalhousie~Lord Cornwallis~Lord Ripon~Raja Ram Mohan Roy campaigned against the practice.
+hist~Where did the Revolt of 1857 begin on 10 May?~Meerut~Delhi~Kanpur~Jhansi~Mangal Pandey had acted earlier, at Barrackpore.
+hist~Who founded the Brahmo Sabha in 1828?~Raja Ram Mohan Roy~Dayananda Saraswati~Swami Vivekananda~Jyotirao Phule~It became the Brahmo Samaj. Dwarkanath Tagore helped start it in Calcutta.
+hist~Who founded the Arya Samaj in 1875?~Dayananda Saraswati~Raja Ram Mohan Roy~Swami Vivekananda~Keshub Chandra Sen~It was founded in Bombay.
+hist~Who founded the Satyashodhak Samaj in 1873?~Jyotirao Phule~B. R. Ambedkar~M. G. Ranade~Dayananda Saraswati~It stood for the rights of women, peasants and Dalits.
+hist~The Jallianwala Bagh massacre took place on which date?~13 April 1919~10 May 1857~5 February 1922~12 March 1930~General Dyer ordered the firing in Amritsar.
+hist~Which incident led Gandhi to call off the Non-Cooperation Movement?~Chauri Chaura~Jallianwala Bagh~Kakori~Lahore Conspiracy~A crowd burned a police station there in February 1922.
+hist~At which session did the Congress declare Purna Swaraj as its goal?~Lahore, 1929~Karachi, 1931~Lucknow, 1916~Nagpur, 1920~The Congress then observed 26 January as Independence Day.
+hist~The Poona Pact of 1932 was signed between Gandhi's side and whom?~B. R. Ambedkar~Muhammad Ali Jinnah~Lord Irwin~Ramsay MacDonald~It gave reserved seats to the depressed classes in place of separate electorates.
+hist~The Gandhi-Irwin Pact was signed in which year?~1931~1929~1932~1935~Gandhi then went to the Second Round Table Conference.
+hist~The Ghadar movement was founded in 1913 by Indians living in which country?~USA~Japan~Germany~South Africa~Sohan Singh Bhakna was its president and Lala Har Dayal its general secretary. Ghadar means mutiny.
+hist~Who formed the Forward Bloc in 1939?~Subhas Chandra Bose~Jayaprakash Narayan~M. N. Roy~Bhagat Singh~Bose had resigned as Congress president that year.
+hist~Who was the first Governor-General of independent India?~Lord Mountbatten~C. Rajagopalachari~Lord Wavell~Rajendra Prasad~C. Rajagopalachari was the only Indian and the last to hold the post.
+hist~Who was the first woman President of the Indian National Congress?~Annie Besant~Sarojini Naidu~Nellie Sengupta~Vijaya Lakshmi Pandit~She presided in 1917. Sarojini Naidu was the first Indian woman to hold the post, in 1925.
+hist~In whose reign did building of the Qutb Minar begin?~Qutb-ud-din Aibak~Alauddin Khalji~Balban~Firoz Shah Tughlaq~It stands in Delhi.
+eco~When was the Reserve Bank of India set up?~1 April 1935~1 January 1949~15 August 1947~1 April 1950~It was nationalised on 1 January 1949.
+eco~Where is the headquarters of the RBI?~Mumbai~New Delhi~Kolkata~Chennai~It moved there from Calcutta in 1937.
+eco~Who was the first Indian Governor of the RBI?~C. D. Deshmukh~Osborne Smith~Manmohan Singh~John Mathai~He took the post in 1943.
+eco~How many banks were nationalised in July 1969?~14~6~20~12~Six more followed in 1980.
+eco~Who signs the one-rupee note?~Finance Secretary~RBI Governor~Finance Minister~President~The Government of India issues it. The RBI issues the other notes.
+eco~When was NABARD set up?~1982~1969~1990~1975~It supports farm and rural credit.
+eco~What does SEBI regulate?~Securities market~Banks~Insurance~Telecom~It got statutory powers in 1992.
+eco~How many companies make up the Sensex?~30~50~100~500~It is the main index of the Bombay Stock Exchange.
+eco~Pradhan Mantri Jan Dhan Yojana was launched in which year?~2014~2016~2015~2018~It opens basic bank accounts for people without one.
+eco~PM-KISAN gives eligible farmer families how much a year?~\u20B96,000~\u20B912,000~\u20B94,000~\u20B910,000~It is paid in three instalments of \u20B92,000.
+eco~Ayushman Bharat PM-JAY gives a family health cover of how much a year?~\u20B95 lakh~\u20B91 lakh~\u20B92 lakh~\u20B910 lakh~It covers hospital treatment.
+eco~Where was Beti Bachao Beti Padhao launched in 2015?~Panipat~Varanasi~Jaipur~Delhi~It was launched on 22 January to address the falling child sex ratio.
+eco~Pradhan Mantri Ujjwala Yojana provides what?~LPG connections to poor households~Free electricity~Crop insurance~Housing loans~It was launched at Ballia, Uttar Pradesh, in 2016.
+eco~Loans under the MUDRA scheme (2015) are meant for what?~Non-agricultural activities~Growing crops~Study abroad~State government projects~Its loan categories include Shishu, Kishor and Tarun.
+eco~When was Make in India launched?~2014~2016~2012~2019~It was launched on 25 September 2014.
+eco~Atal Pension Yojana is mainly for workers in which sector?~Unorganised sector~Central government~Armed forces~Banking~It guarantees a monthly pension of \u20B91,000 to \u20B95,000 after age 60.
+eco~When was the Swachh Bharat Mission launched?~2 October 2014~15 August 2014~26 January 2015~2 October 2019~The date is Gandhi's birthday.
+eco~Who is called the father of the White Revolution in India?~Verghese Kurien~M. S. Swaminathan~Norman Borlaug~C. Subramaniam~He led the dairy co-operatives behind Operation Flood.
+eco~Who was Finance Minister when the economic reforms of 1991 began?~Manmohan Singh~Yashwant Sinha~P. Chidambaram~Pranab Mukherjee~P. V. Narasimha Rao was Prime Minister.
+eco~The First Five-Year Plan started in which year?~1951~1947~1956~1950~The Planning Commission was set up in 1950.
+eco~When did India's demonetisation of \u20B9500 and \u20B91,000 notes take place?~8 November 2016~1 July 2017~8 November 2015~1 April 2016~New \u20B9500 and \u20B92,000 notes were issued.
+eco~Which organisation runs UPI?~NPCI~SEBI~NABARD~IRDAI~NPCI is the National Payments Corporation of India. UPI was launched in 2016.
+eco~Where is the World Trade Organization's headquarters?~Geneva~New York~Washington, D.C.~Paris~It began in 1995 and replaced GATT.
+eco~Where is the headquarters of the World Bank?~Washington, D.C.~Geneva~New York~London~The IMF is also based there. Both came out of the 1944 Bretton Woods Conference.
+eco~The Asian Development Bank has its headquarters in which country?~Philippines~Japan~China~Singapore~It is in Metro Manila. The bank was founded in 1966.
+eco~Where is the New Development Bank (BRICS bank) based?~Shanghai~Mumbai~Moscow~Johannesburg~Its first president was K. V. Kamath of India.
 `;
