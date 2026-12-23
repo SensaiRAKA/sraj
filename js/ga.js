@@ -234,4 +234,72 @@ eco~Where is the World Trade Organization's headquarters?~Geneva~New York~Washin
 eco~Where is the headquarters of the World Bank?~Washington, D.C.~Geneva~New York~London~The IMF is also based there. Both came out of the 1944 Bretton Woods Conference.
 eco~The Asian Development Bank has its headquarters in which country?~Philippines~Japan~China~Singapore~It is in Metro Manila. The bank was founded in 1966.
 eco~Where is the New Development Bank (BRICS bank) based?~Shanghai~Mumbai~Moscow~Johannesburg~Its first president was K. V. Kamath of India.
+geo~Which is the highest mountain peak in the world?~Mount Everest~K2~Kangchenjunga~Lhotse~It is on the border of Nepal and China, at about 8,849 m.
+geo~Kangchenjunga lies on the border of Nepal and which Indian State?~Sikkim~Uttarakhand~Himachal Pradesh~Arunachal Pradesh~It is the third highest mountain in the world.
+geo~Which is the highest peak of South India?~Anamudi~Doddabetta~Guru Shikhar~Mahendragiri~Anamudi is in Kerala, in the Western Ghats.
+geo~Guru Shikhar is the highest peak of which range?~Aravalli~Satpura~Vindhya~Nilgiri~It is near Mount Abu in Rajasthan.
+geo~Majuli, a large river island, is in which river?~Brahmaputra~Ganga~Godavari~Mahanadi~Majuli is in Assam.
+geo~What is the Brahmaputra called in Tibet?~Yarlung Tsangpo~Jamuna~Padma~Meghna~It is called Jamuna in Bangladesh.
+geo~Where does the Godavari rise?~Trimbakeshwar, Nashik~Mahabaleshwar~Amarkantak~Talakaveri~It flows east into the Bay of Bengal.
+geo~Where does the Narmada rise?~Amarkantak~Trimbakeshwar~Mahabaleshwar~Multai~Amarkantak is in Madhya Pradesh.
+geo~The Nagarjuna Sagar Dam is on which river?~Krishna~Godavari~Kaveri~Tungabhadra~It stands between Telangana and Andhra Pradesh.
+geo~The Sardar Sarovar Dam is on which river?~Narmada~Tapi~Sabarmati~Mahi~It is in Gujarat.
+geo~Jog Falls is on which river?~Sharavathi~Kaveri~Krishna~Periyar~It is in Karnataka.
+geo~Loktak Lake is in which State?~Manipur~Assam~Mizoram~Tripura~It is known for floating masses of plants called phumdis.
+geo~Which is the largest State of India by area?~Rajasthan~Madhya Pradesh~Maharashtra~Uttar Pradesh~Goa is the smallest.
+geo~Which State has the largest population in India (Census 2011)?~Uttar Pradesh~Maharashtra~Bihar~West Bengal~Sikkim had the smallest.
+geo~The Indian Standard Time meridian is at what longitude?~82.5\u00B0E~75\u00B0E~80.5\u00B0E~90\u00B0E~It gives a time 5 hours 30 minutes ahead of UTC.
+geo~Which line separates India and China in the eastern sector?~McMahon Line~Radcliffe Line~Durand Line~Line of Control~It was drawn at the Simla Convention of 1914.
+geo~The Radcliffe Line became the border between India and whom in 1947?~Pakistan~China~Nepal~Myanmar~It was drawn by Sir Cyril Radcliffe.
+geo~The Thar Desert lies mostly in which State?~Rajasthan~Gujarat~Punjab~Haryana~About two-thirds of the desert is in India.
+geo~The Ten Degree Channel separates which islands?~Andaman and Nicobar~Lakshadweep and Maldives~India and Sri Lanka~Minicoy and Amindivi~It is named after the 10 degree north latitude.
+geo~Barren Island is known for what?~An active volcano~A coral reef~A salt lake~A lighthouse~It is in the Andaman Sea.
+geo~Which planet is the largest in the Solar System?~Jupiter~Saturn~Neptune~Earth~Jupiter is a gas giant.
+sci~What is the chemical symbol of gold?~Au~Ag~Gd~Go~It comes from the Latin aurum. Ag is silver.
+sci~What is the chemical symbol of iron?~Fe~Ir~In~I~It comes from the Latin ferrum.
+sci~Which gas is most common in Earth's atmosphere?~Nitrogen~Oxygen~Carbon dioxide~Argon~Nitrogen is about 78% and oxygen about 21%.
+sci~What is the SI unit of electric current?~Ampere~Volt~Ohm~Watt~Volt is for potential difference and ohm for resistance.
+sci~What is the SI unit of power?~Watt~Joule~Newton~Pascal~One watt is one joule per second.
+sci~What does a dioptre measure?~Power of a lens~Loudness of sound~Pressure~Brightness~It is the reciprocal of focal length in metres.
+sci~Which is the largest organ of the human body?~Skin~Liver~Lungs~Brain~The liver is the heaviest internal organ.
+sci~Which is the largest gland in the human body?~Liver~Pancreas~Thyroid~Pituitary~It makes bile.
+sci~How many bones does an adult human have?~206~208~300~196~Babies have more, and some join together with age.
+sci~Which is the longest bone in the human body?~Femur~Tibia~Humerus~Fibula~It is the thigh bone.
+sci~Who discovered penicillin?~Alexander Fleming~Louis Pasteur~Edward Jenner~Robert Koch~He found it in 1928.
+sci~Malaria is spread by which mosquito?~Female Anopheles~Aedes~Culex~Male Anopheles~The parasite is Plasmodium.
+sci~Which vitamin does the body make in sunlight?~Vitamin D~Vitamin A~Vitamin C~Vitamin K~It helps the body absorb calcium.
+sci~Rust is mainly what?~Iron oxide~Iron sulphide~Iron chloride~Iron carbonate~It needs both water and oxygen to form.
+sci~Bronze is an alloy of copper and mainly what?~Tin~Zinc~Nickel~Lead~Brass is copper and zinc.
+sci~Which is the hardest natural substance?~Diamond~Quartz~Iron~Graphite~Diamond is a form of carbon.
+sci~Which law says every action has an equal and opposite reaction?~Newton's third law~Newton's first law~Newton's second law~Hooke's law~The first law is also called the law of inertia.
+sci~Which part of the eye forms the image?~Retina~Cornea~Iris~Pupil~It is the light-sensitive layer at the back of the eye.
+sci~Which acid is in the human stomach?~Hydrochloric acid~Sulphuric acid~Nitric acid~Acetic acid~It helps in digesting food.
+sci~Which acid is found in vinegar?~Acetic acid~Citric acid~Lactic acid~Formic acid~Vinegar is acetic acid diluted in water.
+sci~What is dry ice?~Solid carbon dioxide~Frozen nitrogen~Solid ammonia~Ice without salt~It turns straight from solid to gas.
+sci~What carries oxygen in the blood?~Haemoglobin~Plasma~Platelets~White blood cells~Haemoglobin contains iron.
+sci~Chandrayaan-3 landed near which part of the Moon in August 2023?~South pole~North pole~Equator~Far side~India was the first to land in that region.
+sci~What was India's first satellite, launched in 1975?~Aryabhata~Bhaskara~Rohini~INSAT-1A~It was launched by a Soviet rocket.
+cult~Which dance form comes from Kerala?~Kathakali~Kathak~Odissi~Sattriya~It is known for elaborate make-up and costumes.
+cult~Sattriya dance comes from which State?~Assam~Manipur~Odisha~Kerala~It began in monasteries called sattras.
+cult~Garba is a folk dance of which State?~Gujarat~Rajasthan~Punjab~Maharashtra~It is danced during Navratri.
+cult~Ghoomar is a folk dance of which State?~Rajasthan~Gujarat~Haryana~Punjab~Women dance it in flowing dresses called ghaghara.
+cult~Madhubani painting comes from which region?~Mithila, Bihar~Kutch, Gujarat~Kangra, Himachal~Tanjore, Tamil Nadu~It is also called Mithila art.
+cult~Warli painting comes from which State?~Maharashtra~Odisha~Bihar~Gujarat~It is a tribal art made with simple shapes.
+cult~Where is the Konark Sun Temple?~Odisha~Gujarat~Karnataka~Tamil Nadu~Narasimhadeva I built it in the 13th century, in the shape of a chariot.
+cult~The Khajuraho temples were built by which dynasty?~Chandela~Chola~Pala~Paramara~They are in Madhya Pradesh.
+cult~Which king is credited with the Kailasa temple at Ellora?~Krishna I (Rashtrakuta)~Rajaraja Chola~Harsha~Pulakeshin II~It is cut out of a single rock.
+cult~Where is the Hornbill Festival held?~Nagaland~Mizoram~Sikkim~Meghalaya~It is held every December.
+cult~Onam is the main festival of which State?~Kerala~Tamil Nadu~Karnataka~Goa~It is linked with King Mahabali.
+cult~Who wrote 'Gitanjali'?~Rabindranath Tagore~Bankim Chandra Chatterjee~Sarojini Naidu~Premchand~Tagore won the Nobel Prize in Literature in 1913.
+cult~Who wrote 'Godaan'?~Premchand~Jaishankar Prasad~Mahadevi Verma~Harivansh Rai Bachchan~It is about the life of a poor farmer.
+cult~Where is the headquarters of South Central Railway?~Secunderabad~Chennai~Hubballi~Bilaspur~It is in Telangana.
+cult~Where is the headquarters of South Western Railway?~Hubballi~Bengaluru~Mysuru~Secunderabad~The zone began in 2003.
+cult~Where is Integral Coach Factory?~Chennai~Kapurthala~Varanasi~Raebareli~Vande Bharat trains were first built there.
+env~Chipko movement was about protecting what?~Trees~Rivers~Tigers~Coral reefs~People hugged trees to stop them being cut, in the 1970s.
+env~When is World Environment Day?~5 June~22 April~16 September~22 March~It was first held in 1973.
+env~The Montreal Protocol (1987) protects what?~Ozone layer~Wetlands~Whales~Forests~It phases out chemicals such as CFCs.
+env~The Kyoto Protocol (1997) deals with what?~Greenhouse gas emissions~Ozone layer~Wildlife trade~Nuclear waste~The Paris Agreement of 2015 is a separate treaty on climate change.
+env~Which was India's first national park?~Jim Corbett~Kaziranga~Gir~Kanha~It was set up in 1936 as Hailey National Park.
+env~Gir National Park is the home of which animal?~Asiatic lion~One-horned rhinoceros~Snow leopard~Wild ass~It is in Gujarat.
+env~Which is the largest mangrove forest in the world?~Sundarbans~Bhitarkanika~Pichavaram~Everglades~It is spread over India and Bangladesh.
 `;
